@@ -1,0 +1,84 @@
+{
+  "data_origin": "measured",
+  "source": "ESP32 live readings from room01 SQLite after profile firmware upload",
+  "scope": "Configuration and connectivity check only. No independently labelled occupancy or airflow measurement.",
+  "samples": [
+    {
+      "received_utc": "2026-12-24T07:42:12.730919+00:00",
+      "mode": "auto",
+      "temperature": 20.1,
+      "co2": null,
+      "co2_status": "warmup",
+      "occupied": true,
+      "profile": "occupied",
+      "vacancy_remaining_s": 0,
+      "fan": false,
+      "fan_reason": "idle",
+      "schedule_revision": 1798097307349
+    },
+    {
+      "received_utc": "2026-12-24T07:42:17.340921+00:00",
+      "mode": "auto",
+      "temperature": 20.1,
+      "co2": null,
+      "co2_status": "warmup",
+      "occupied": true,
+      "profile": "occupied",
+      "vacancy_remaining_s": 0,
+      "fan": false,
+      "fan_reason": "idle",
+      "schedule_revision": 1798097307349
+    },
+    {
+      "received_utc": "2026-12-24T07:42:22.760969+00:00",
+      "mode": "auto",
+      "temperature": 20.1,
+      "co2": null,
+      "co2_status": "warmup",
+      "occupied": true,
+      "profile": "occupied",
+      "vacancy_remaining_s": 0,
+      "fan": false,
+      "fan_reason": "idle",
+      "schedule_revision": 1798097307349
+    },
+    {
+      "received_utc": "2026-12-24T07:42:28.100055+00:00",
+      "mode": "auto",
+      "temperature": 20.1,
+      "co2": null,
+      "co2_status": "warmup",
+      "occupied": true,
+      "profile": "occupied",
+      "vacancy_remaining_s": 0,
+      "fan": false,
+      "fan_reason": "idle",
+      "schedule_revision": 1798097307349
+    },
+    {
+      "received_utc": "2026-12-24T07:42:32.800904+00:00",
+      "mode": "auto",
+      "temperature": 20.1,
+      "co2": null,
+      "co2_status": "warmup",
+      "occupied": true,
+      "profile": "occupied",
+      "vacancy_remaining_s": 0,
+      "fan": false,
+      "fan_reason": "idle",
+      "schedule_revision": 1798097307349
+    }
+  ],
+  "config": {
+    "temp_on": 26,
+    "temp_off": 24,
+    "co2_on": 1000,
+    "co2_off": 800,
+    "vacant_temp_on": 35,
+    "vacant_temp_off": 33,
+    "vacancy_seconds": 120,
+    "temp_alarm": 30,
+    "co2_alarm": 1000,
+    "humidity_alarm": 80
+  }
+}

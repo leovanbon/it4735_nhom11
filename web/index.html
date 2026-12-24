@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nhóm 11 · Giám sát phòng học</title>
+  <link rel="stylesheet" href="/style.css?v=profiles-1">
+  <script src="/app.js?v=profiles-1" defer></script>
+</head>
+<body>
+<main>
+  <h1>Giám sát phòng học</h1>
+  <article id="sign-in" hidden>
+    <h2>Đăng nhập</h2>
+    <form id="login">
+      <label>Tài khoản<input name="username" autocomplete="username" required></label>
+      <label>Mật khẩu<input name="password" type="password" autocomplete="current-password" required></label>
+      <button>Đăng nhập</button>
+    </form>
+    <p id="login-error" role="status"></p>
+  </article>
+  <div id="workspace" hidden>
+    <div class="session-bar">
+      <span id="account"></span>
+      <button id="logout">Đăng xuất</button>
+    </div>
+    <article id="overview" hidden>
+      <div class="chart-heading">
+        <h2>Tổng quan tòa nhà</h2>
+        <div class="buttons">
+          <label>Tòa nhà <select id="building-filter"></select></label>
+          <label>Trạng thái
+            <select id="room-filter">
+              <option value="">Tất cả</option>
+              <option value="alert">Cảnh báo</option>
+              <option value="offline">Ngoại tuyến</option>
+              <option value="fan">Đang bật quạt</option>
+            </select>
+          </label>
+        </div>
+      </div>
+      <p id="overview-stats" role="status"></p>
+      <div class="table">
+        <table>
+          <thead><tr><th>Phòng</th><th>Kết nối</th><th>Nhiệt độ</th><th>Độ ẩm</th><th>CO₂</th><th>Hiện diện</th><th>Quạt</th><th>Cảnh báo</th></tr></thead>
+          <tbody id="room-list"></tbody>
+        </table>
+      </div>
+    </article>
+    <label id="assigned-panel" hidden>Phòng được phân công
+      <select id="assigned-room"></select>
+    </label>
+    <nav id="room-nav" aria-label="Chức năng phòng" hidden>
+      <button data-view="live" aria-pressed="true">Tổng quan</button>
+      <button data-view="history">Lịch sử</button>
+      <button data-view="schedule">Lịch học và quạt</button>
+      <button data-view="settings" id="settings-button" hidden>Cài đặt</button>
+    </nav>
+    <section id="room-detail" aria-labelledby="room-title" hidden>
+      <h2 id="room-title"></h2>
+      <div id="status" role="status">Đang kết nối máy chủ…</div>
+      <p id="message" role="status"></p>
+      <div data-panel="live">
+        <section class="metrics" aria-label="Số đo hiện tại">
+          <article><label>Nhiệt độ</label><strong id="temperature">—</strong><span>°C</span></article>
+          <article><label>Độ ẩm</label><strong id="humidity">—</strong><span>%RH</span></article>
+          <article><label>CO₂</label><strong id="co2">—</strong><span>ppm</span></article>
+        </section>
+        <p id="presence"></p>
+        <p id="updated">Chưa có dữ liệu</p>
+        <p id="alarm" role="status"></p>
+
+        <article>
+          <h2>Điều khiển quạt</h2>
+          <p id="device">Chờ trạng thái thiết bị</p>
+          <p id="active-profile"></p>
+          <p id="fan-context"></p>
+          <div class="buttons">
+            <button data-mode="auto" data-device>Tự động</button>
+            <button data-mode="manual" data-device>Thủ công</button>
+            <button data-fan="true" data-device>Bật quạt</button>
+            <button data-fan="false" data-device>Tắt quạt</button>
+          </div>
+        </article>
+        <article>
+          <h2>Lệnh gần đây</h2>
+          <div class="table">
+            <table>
+              <thead><tr><th>Thời gian</th><th>Người gửi</th><th>Lệnh</th><th>Kết quả</th></tr></thead>
+              <tbody id="commands"></tbody>
+            </table>
+          </div>
+        </article>
+      </div>
+      <div data-panel="schedule" hidden>
+        <section class="grid">
+          <article>
+            <h2>Thời khóa biểu</h2>
+            <form id="timetable-form">
+              <label class="full-width">Tên buổi học<input name="title" maxlength="100" required></label>
+              <label>Bắt đầu (UTC+7)<input name="start" type="datetime-local" required></label>
+              <label>Kết thúc (UTC+7)<input name="end" type="datetime-local" required></label>
+              <div class="buttons full-width">
+                <button id="class-save">Thêm buổi học</button>
+                <button type="button" id="class-reset" hidden>Hủy sửa</button>
+              </div>
+            </form>
+            <div id="timetable"></div>
+          </article>
+
+          <article>
+            <h2>Lịch quạt theo thời khóa biểu trong 24 giờ tới</h2>
+            <p id="plan-current"></p>
+            <p id="plan-sync" role="status"></p>
+            <div id="predictions"></div>
+          </article>
+        </section>
+        <p id="plan-message" role="status"></p>
+
+      </div>
+      <article data-panel="history" hidden>
+        <div class="chart-heading">
+          <h2>Biểu đồ số đo</h2>
+          <label>Khoảng thời gian
+            <select id="chart-hours">
+              <option value="1">1 giờ</option>
+              <option value="6">6 giờ</option>
+              <option value="24">24 giờ</option>
+              <option value="168">7 ngày</option>
+            </select>
+          </label>
+        </div>
+        <div class="buttons chart-zoom" role="group" aria-label="Điều chỉnh khung thời gian">
+          <button type="button" id="chart-zoom-in" disabled>Phóng to</button>
+          <button type="button" id="chart-zoom-out" disabled>Thu nhỏ</button>
+          <button type="button" id="chart-reset" disabled>Về khung ban đầu</button>
+        </div>
+        <p id="chart-help">Rê chuột hoặc chạm để xem số đo. Kéo ngang bằng chuột để phóng to khoảng thời gian. Dùng phím mũi tên khi biểu đồ được chọn.</p>
+        <p id="chart-status" role="status">Đang tải dữ liệu…</p>
+        <div id="charts"></div>
+      </article>
+
+      <div data-panel="settings" hidden>
+        <article id="config-card">
+          <h2>Ngưỡng điều khiển và cảnh báo</h2>
+          <form id="config">
+            <strong class="full-width">Khi có người hoặc đang chờ xác nhận</strong>
+            <label>Nhiệt độ bật (°C)<input name="temp_on" type="number" step="0.1" required></label>
+            <label>Nhiệt độ tắt (°C)<input name="temp_off" type="number" step="0.1" required></label>
+            <fieldset class="full-width" id="vacancy-settings" disabled hidden>
+              <legend>Khi phòng trống</legend>
+              <label>Nhiệt độ bật (°C)<input name="vacant_temp_on" type="number" step="0.1" min="-40" max="80" required></label>
+              <label>Nhiệt độ tắt (°C)<input name="vacant_temp_off" type="number" step="0.1" min="-40" max="80" required></label>
+              <label class="full-width">Chờ sau lần phát hiện cuối (5–1800 giây)<input name="vacancy_seconds" type="number" min="5" max="1800" step="1" required></label>
+            </fieldset>
+            <strong class="full-width">CO₂ và cảnh báo dùng chung</strong>
+            <label>CO₂ bật (ppm)<input name="co2_on" type="number" step="any" required></label>
+            <label>CO₂ tắt (ppm)<input name="co2_off" type="number" step="any" required></label>
+            <label>Cảnh báo nhiệt độ (°C)<input name="temp_alarm" type="number" step="0.1" required></label>
+            <label>Cảnh báo CO₂ (ppm)<input name="co2_alarm" type="number" step="any" required></label>
+            <label>Cảnh báo độ ẩm (%RH)<input name="humidity_alarm" type="number" step="any" required></label>
+            <button data-device>Lưu ngưỡng</button>
+          </form>
+        </article>
+        <details id="sim-controls" hidden>
+          <summary>Kịch bản thử nghiệm</summary>
+          <div class="buttons">
+            <button data-scenario="normal" data-device>Bình thường</button>
+            <button data-scenario="hot" data-device>Chỉ nhiệt độ cao</button>
+            <button data-scenario="high" data-device>Vượt ngưỡng</button>
+            <button data-scenario="sensor_error" data-device>Lỗi CO₂</button>
+            <button data-scenario="offline" data-device>Mất mạng 25 giây</button>
+            <button data-scenario="occupied" data-device>Có người</button>
+            <button data-scenario="empty" data-device>Phòng trống</button>
+          </div>
+        </details>
+      </div>
+    </section>
+    <div data-panel="settings" hidden>
+      <details id="account-management" class="account-management" hidden>
+        <summary>Tài khoản giảng viên</summary>
+        <p id="account-message" role="status"></p>
+        <div class="table">
+          <table>
+            <thead><tr><th>Tài khoản</th><th>Phòng được giao</th><th>Trạng thái</th><th></th></tr></thead>
+            <tbody id="account-list"></tbody>
+          </table>
+        </div>
+        <form id="account-form">
+          <label>Tên đăng nhập<input name="username" maxlength="80" required></label>
+          <label><span id="account-password-label">Mật khẩu</span>
+            <input name="password" type="password" autocomplete="new-password" minlength="12" maxlength="256" required>
+          </label>
+          <fieldset class="full-width">
+            <legend>Phòng được giao</legend>
+            <div id="account-rooms" class="account-rooms"></div>
+          </fieldset>
+          <label class="account-checkbox full-width"><input name="enabled" type="checkbox" checked> Cho phép đăng nhập</label>
+          <div class="buttons full-width">
+            <button id="account-save" type="submit">Tạo tài khoản</button>
+            <button id="account-cancel" type="button" hidden>Hủy sửa</button>
+          </div>
+        </form>
+      </details>
+    </div>
+  </div>
+</main>
+</body>
+</html>

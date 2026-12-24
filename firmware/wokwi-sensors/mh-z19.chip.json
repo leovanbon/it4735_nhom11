@@ -1,0 +1,8 @@
+{
+  "name": "MH-Z19 (UART)",
+  "author": "Nhóm 11",
+  "pins": ["TXD", "RXD", "VIN", "GND", "", "", "", ""],
+  "controls": [
+    { "id": "ppm", "label": "CO2 (ppm)", "type": "range", "min": 400, "max": 2000, "step": 10 }
+  ]
+}

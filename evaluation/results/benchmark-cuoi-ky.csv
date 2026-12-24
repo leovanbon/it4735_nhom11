@@ -1,0 +1,32 @@
+﻿data_origin,requirement,trial,target_fan,observed_seconds,capture_to_vps_s,vps_to_dom_s,result,fresh_fan_state_matches
+live_esp32_vps_firefox,NFR1,1,,2.231,1.903,0.328,displayed_in_target,
+live_esp32_vps_firefox,NFR1,2,,1.232,1.116,0.116,displayed_in_target,
+live_esp32_vps_firefox,NFR1,3,,2.233,1.437,0.796,displayed_in_target,
+live_esp32_vps_firefox,NFR1,4,,2.247,1.644,0.603,displayed_in_target,
+live_esp32_vps_firefox,NFR1,5,,2.238,1.873,0.365,displayed_in_target,
+live_esp32_vps_firefox,NFR1,6,,1.234,1.093,0.141,displayed_in_target,
+live_esp32_vps_firefox,NFR1,7,,1.237,0.304,0.934,displayed_in_target,
+live_esp32_vps_firefox,NFR1,8,,1.239,0.511,0.728,displayed_in_target,
+live_esp32_vps_firefox,NFR1,9,,1.247,1.013,0.234,displayed_in_target,
+live_esp32_vps_firefox,NFR1,10,,2.246,1.237,1.009,displayed_in_target,
+live_esp32_vps_firefox,NFR1,11,,1.245,0.436,0.81,displayed_in_target,
+live_esp32_vps_firefox,NFR1,12,,1.251,0.877,0.374,displayed_in_target,
+live_esp32_vps_firefox,NFR1,13,,1.249,1.083,0.166,displayed_in_target,
+live_esp32_vps_firefox,NFR1,14,,2.251,1.313,0.938,displayed_in_target,
+live_esp32_vps_firefox,NFR1,15,,1.251,1.138,0.113,displayed_in_target,
+live_esp32_vps_firefox,NFR1,16,,2.257,1.342,0.915,displayed_in_target,
+live_esp32_vps_firefox,NFR1,17,,2.255,1.366,0.889,displayed_in_target,
+live_esp32_vps_firefox,NFR1,18,,2.26,1.278,0.982,displayed_in_target,
+live_esp32_vps_firefox,NFR1,19,,2.257,1.299,0.958,displayed_in_target,
+live_esp32_vps_firefox,NFR1,20,,2.262,1.418,0.844,displayed_in_target,
+live_esp32_vps_firefox,NFR2,1,1,1.902,,,Đã áp dụng,True
+live_esp32_vps_firefox,NFR2,2,0,1.447,,,Đã áp dụng,True
+live_esp32_vps_firefox,NFR2,3,1,1.418,,,Đã áp dụng,True
+live_esp32_vps_firefox,NFR2,4,0,1.443,,,Đã áp dụng,True
+live_esp32_vps_firefox,NFR2,5,1,1.48,,,Đã áp dụng,True
+live_esp32_vps_firefox,NFR2,6,0,2.396,,,Đã áp dụng,True
+live_esp32_vps_firefox,NFR2,7,1,1.448,,,Đã áp dụng,True
+live_esp32_vps_firefox,NFR2,8,0,1.428,,,Đã áp dụng,True
+live_esp32_vps_firefox,NFR2,9,1,1.433,,,Đã áp dụng,True
+live_esp32_vps_firefox,NFR2,10,0,1.458,,,Đã áp dụng,True
+live_esp32_vps_firefox,NFR3,1,,14.973,,,displayed_in_target,

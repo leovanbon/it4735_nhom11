@@ -1,0 +1,47 @@
+{
+  "data_origin": "hardware",
+  "room": "room01",
+  "description": "First live VPS receipt per observed firmware version and trial state in the verification window. Null indicates a field absent from that release.",
+  "samples": [
+    {
+      "utc": "2026-12-24T20:29:03.679006+00:00",
+      "firmware_version": 1,
+      "ota_trial": null,
+      "wifi_profile": null,
+      "mode": "auto",
+      "schedule_revision": 1798099200620
+    },
+    {
+      "utc": "2026-12-24T20:34:39.629320+00:00",
+      "firmware_version": 3,
+      "ota_trial": true,
+      "wifi_profile": null,
+      "mode": "auto",
+      "schedule_revision": 1798099200620
+    },
+    {
+      "utc": "2026-12-24T20:34:51.299451+00:00",
+      "firmware_version": 3,
+      "ota_trial": false,
+      "wifi_profile": null,
+      "mode": "auto",
+      "schedule_revision": 1798099200620
+    },
+    {
+      "utc": "2026-12-24T20:37:37.651804+00:00",
+      "firmware_version": 4,
+      "ota_trial": true,
+      "wifi_profile": 1,
+      "mode": "auto",
+      "schedule_revision": 1798099200620
+    },
+    {
+      "utc": "2026-12-24T20:38:02.843761+00:00",
+      "firmware_version": 4,
+      "ota_trial": false,
+      "wifi_profile": 1,
+      "mode": "auto",
+      "schedule_revision": 1798099200620
+    }
+  ]
+}

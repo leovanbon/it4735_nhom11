@@ -1,0 +1,17 @@
+{
+  "data_origin": "measured",
+  "snapshot_at_utc": "2026-12-21T01:18:28Z",
+  "device_id": "esp32-room01-01",
+  "retained_hardware_rows": 87506,
+  "retained_live_rows": 81212,
+  "gap_limit_s": 15,
+  "longest_live_receipt_run": {
+    "first_receipt_utc": "2026-12-19T03:56:42Z",
+    "last_receipt_utc": "2026-12-21T01:09:37Z",
+    "elapsed_s_rounded": 162775,
+    "live_rows": 32556,
+    "valid_boot_sequence_ids": 32556,
+    "distinct_boot_ids": 1,
+    "max_internal_gap_s": 7.25
+  }
+}

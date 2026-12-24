@@ -1,0 +1,19 @@
+[Unit]
+Description=Authenticated Mosquitto broker for IoT G11
+After=network.target
+
+[Service]
+Type=simple
+User=mosquitto
+Group=mosquitto
+ExecStart=/opt/iot-g11/bin/mosquitto -c /etc/mosquitto/iot-g11/mosquitto.conf
+ExecReload=/bin/kill -HUP $MAINPID
+Restart=on-failure
+RestartSec=2s
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

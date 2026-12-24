@@ -1,0 +1,170 @@
+{
+  "data_origin": "local_test_simulator",
+  "poll_seconds": 1,
+  "update_trials": [
+    {
+      "trial": 1,
+      "source_timestamp": 1797328252.8706396,
+      "seconds": 0.2204
+    },
+    {
+      "trial": 2,
+      "source_timestamp": 1797328257.8745308,
+      "seconds": 0.2301
+    },
+    {
+      "trial": 3,
+      "source_timestamp": 1797328262.8787353,
+      "seconds": 0.239
+    },
+    {
+      "trial": 4,
+      "source_timestamp": 1797328267.882678,
+      "seconds": 0.248
+    },
+    {
+      "trial": 5,
+      "source_timestamp": 1797328272.886737,
+      "seconds": 0.2578
+    },
+    {
+      "trial": 6,
+      "source_timestamp": 1797328277.8906655,
+      "seconds": 0.2669
+    },
+    {
+      "trial": 7,
+      "source_timestamp": 1797328282.894623,
+      "seconds": 0.2761
+    },
+    {
+      "trial": 8,
+      "source_timestamp": 1797328287.8986397,
+      "seconds": 0.2856
+    },
+    {
+      "trial": 9,
+      "source_timestamp": 1797328292.902535,
+      "seconds": 0.2961
+    },
+    {
+      "trial": 10,
+      "source_timestamp": 1797328297.9064605,
+      "seconds": 0.3056
+    },
+    {
+      "trial": 11,
+      "source_timestamp": 1797328302.9103663,
+      "seconds": 0.3155
+    },
+    {
+      "trial": 12,
+      "source_timestamp": 1797328307.9143677,
+      "seconds": 0.3245
+    },
+    {
+      "trial": 13,
+      "source_timestamp": 1797328312.9184484,
+      "seconds": 0.3341
+    },
+    {
+      "trial": 14,
+      "source_timestamp": 1797328317.922447,
+      "seconds": 0.3433
+    },
+    {
+      "trial": 15,
+      "source_timestamp": 1797328322.9266129,
+      "seconds": 0.3536
+    },
+    {
+      "trial": 16,
+      "source_timestamp": 1797328327.9306488,
+      "seconds": 0.364
+    },
+    {
+      "trial": 17,
+      "source_timestamp": 1797328332.9347255,
+      "seconds": 0.3736
+    },
+    {
+      "trial": 18,
+      "source_timestamp": 1797328337.938621,
+      "seconds": 0.3835
+    },
+    {
+      "trial": 19,
+      "source_timestamp": 1797328342.9425554,
+      "seconds": 0.3936
+    },
+    {
+      "trial": 20,
+      "source_timestamp": 1797328347.9466736,
+      "seconds": 0.4039
+    }
+  ],
+  "ack_trials": [
+    {
+      "trial": 1,
+      "fan_on": true,
+      "seconds": 0.007,
+      "status": "applied"
+    },
+    {
+      "trial": 2,
+      "fan_on": false,
+      "seconds": 1.0109,
+      "status": "applied"
+    },
+    {
+      "trial": 3,
+      "fan_on": true,
+      "seconds": 0.0074,
+      "status": "applied"
+    },
+    {
+      "trial": 4,
+      "fan_on": false,
+      "seconds": 0.0071,
+      "status": "applied"
+    },
+    {
+      "trial": 5,
+      "fan_on": true,
+      "seconds": 0.0084,
+      "status": "applied"
+    },
+    {
+      "trial": 6,
+      "fan_on": false,
+      "seconds": 0.0085,
+      "status": "applied"
+    },
+    {
+      "trial": 7,
+      "fan_on": true,
+      "seconds": 0.007,
+      "status": "applied"
+    },
+    {
+      "trial": 8,
+      "fan_on": false,
+      "seconds": 0.007,
+      "status": "applied"
+    },
+    {
+      "trial": 9,
+      "fan_on": true,
+      "seconds": 0.0073,
+      "status": "applied"
+    },
+    {
+      "trial": 10,
+      "fan_on": false,
+      "seconds": 0.0073,
+      "status": "applied"
+    }
+  ],
+  "offline_from_last_received_s": 15.5294,
+  "resumed_gap_s": 30.0064
+}

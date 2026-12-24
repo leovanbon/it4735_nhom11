@@ -1,0 +1,94 @@
+{
+  "calibration": {
+    "noise": {
+      "temperature": 0.05,
+      "humidity": 0.07071067811865475,
+      "co2": 1.414213562373095
+    },
+    "missing_co2_probability": 0.0053386431189218824,
+    "temp_center_c": 25.4,
+    "rh_center_pct": 71.8,
+    "co2_p50": 656.0,
+    "co2_p95": 1566.0
+  },
+  "ventilation_trials": 120,
+  "ventilation_rows": 172800,
+  "presence": [
+    {
+      "data_origin": "synthetic",
+      "method": "timetable_only",
+      "slots": 336,
+      "tp": 63,
+      "tn": 248,
+      "fp": 15,
+      "fn": 10,
+      "accuracy": 0.9256,
+      "precision": 0.8077,
+      "recall": 0.863,
+      "f1": 0.8344
+    },
+    {
+      "data_origin": "synthetic",
+      "method": "timetable_and_history",
+      "slots": 336,
+      "tp": 71,
+      "tn": 248,
+      "fp": 15,
+      "fn": 2,
+      "accuracy": 0.9494,
+      "precision": 0.8256,
+      "recall": 0.9726,
+      "f1": 0.8931
+    }
+  ],
+  "storage": {
+    "data_origin": "local_storage_test_synthetic_input",
+    "records": 120960,
+    "step_s": 5,
+    "start_inclusive": "2026-02-02T00:00:00+07:00",
+    "last": "2026-02-08T23:59:55+07:00",
+    "end_exclusive": "2026-02-09T00:00:00+07:00",
+    "chart_points": 600,
+    "batch_insert_s": 0.764,
+    "history_queries_ms": [
+      295.01,
+      291.89,
+      294.68,
+      291.29,
+      297.92
+    ],
+    "median_history_ms": 294.68,
+    "database_bytes": 34041856
+  },
+  "offline": {
+    "data_origin": "synthetic",
+    "seconds_offline": 600,
+    "max_queued_samples": 120,
+    "replayed_samples": 120
+  },
+  "parameters": {
+    "step_s": 5,
+    "volume_m3": 180,
+    "outside_ppm": 420,
+    "l_s_person": 0.0045,
+    "ach_off": 0.5,
+    "ach_on": {
+      "tuan_hoan": 0.5,
+      "trao_doi_thap": 2,
+      "trao_doi_vua": 3.5,
+      "trao_doi_cao": 5
+    },
+    "class_sizes": [
+      20,
+      35,
+      50
+    ],
+    "seeds": [
+      473501,
+      473502,
+      473503,
+      473504,
+      473505
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+[Unit]
+Description=Group 11 simulated classroom (demo)
+After=iot-g11-mqtt.service iot-g11.service
+Wants=iot-g11-mqtt.service iot-g11.service
+
+[Service]
+User=iot-g11-demo
+WorkingDirectory=/opt/iot-g11
+ExecStart=/usr/bin/python3 -Bu /opt/iot-g11/simulator/device.py
+Environment=PATH=/opt/iot-g11/bin:/usr/sbin:/usr/bin
+Environment=IOT_ROOM_ID=demo IOT_DEVICE_ID=esp32-sim-demo
+Environment=MQTT_HOST=127.0.0.1 MQTT_PORT=18884
+Environment=XDG_CONFIG_HOME=/etc/iot-g11-demo DATA_DIR=/var/lib/iot-g11-demo
+StateDirectory=iot-g11-demo
+StateDirectoryMode=0700
+UMask=0077
+Restart=always
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target

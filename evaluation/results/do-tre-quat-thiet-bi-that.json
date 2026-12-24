@@ -1,0 +1,113 @@
+{
+  "data_origin": "live_esp32_vps_firefox",
+  "started_at": "2026-12-16T14:01:28.377Z",
+  "operation": "commands",
+  "output": {
+    "target_commands": 10,
+    "original": {
+      "mode": "auto",
+      "fan": false
+    },
+    "restore": {
+      "label": "Đã áp dụng",
+      "seconds": 1.419,
+      "applied": true
+    },
+    "final": {
+      "mode": "auto",
+      "fan": false
+    },
+    "trials": [
+      {
+        "trial": 1,
+        "requested_fan_on": true,
+        "label": "Đã áp dụng",
+        "seconds": 1.877,
+        "applied": true,
+        "fresh_telemetry_matched": true,
+        "ack_to_telemetry_observed_s": 2.041
+      },
+      {
+        "trial": 2,
+        "requested_fan_on": false,
+        "label": "Đã áp dụng",
+        "seconds": 1.452,
+        "applied": true,
+        "fresh_telemetry_matched": true,
+        "ack_to_telemetry_observed_s": 4.087
+      },
+      {
+        "trial": 3,
+        "requested_fan_on": true,
+        "label": "Đã áp dụng",
+        "seconds": 1.409,
+        "applied": true,
+        "fresh_telemetry_matched": true,
+        "ack_to_telemetry_observed_s": 3.057
+      },
+      {
+        "trial": 4,
+        "requested_fan_on": false,
+        "label": "Đã áp dụng",
+        "seconds": 1.437,
+        "applied": true,
+        "fresh_telemetry_matched": true,
+        "ack_to_telemetry_observed_s": 3.061
+      },
+      {
+        "trial": 5,
+        "requested_fan_on": true,
+        "label": "Đã áp dụng",
+        "seconds": 1.434,
+        "applied": true,
+        "fresh_telemetry_matched": true,
+        "ack_to_telemetry_observed_s": 3.156
+      },
+      {
+        "trial": 6,
+        "requested_fan_on": false,
+        "label": "Đã áp dụng",
+        "seconds": 1.331,
+        "applied": true,
+        "fresh_telemetry_matched": true,
+        "ack_to_telemetry_observed_s": 3.054
+      },
+      {
+        "trial": 7,
+        "requested_fan_on": true,
+        "label": "Đã áp dụng",
+        "seconds": 1.443,
+        "applied": true,
+        "fresh_telemetry_matched": true,
+        "ack_to_telemetry_observed_s": 3.066
+      },
+      {
+        "trial": 8,
+        "requested_fan_on": false,
+        "label": "Đã áp dụng",
+        "seconds": 1.42,
+        "applied": true,
+        "fresh_telemetry_matched": true,
+        "ack_to_telemetry_observed_s": 3.059
+      },
+      {
+        "trial": 9,
+        "requested_fan_on": true,
+        "label": "Đã áp dụng",
+        "seconds": 1.44,
+        "applied": true,
+        "fresh_telemetry_matched": true,
+        "ack_to_telemetry_observed_s": 2.036
+      },
+      {
+        "trial": 10,
+        "requested_fan_on": false,
+        "label": "Đã áp dụng",
+        "seconds": 1.454,
+        "applied": true,
+        "fresh_telemetry_matched": true,
+        "ack_to_telemetry_observed_s": 4.075
+      }
+    ]
+  }
+}

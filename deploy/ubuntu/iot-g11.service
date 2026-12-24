@@ -1,0 +1,35 @@
+[Unit]
+Description=IoT G11 dashboard and receiver
+After=iot-g11-mqtt.service
+Wants=iot-g11-mqtt.service
+
+[Service]
+Type=simple
+User=iot-g11
+Group=iot-g11
+WorkingDirectory=/opt/iot-g11
+ExecStart=/usr/bin/python3 /opt/iot-g11/backend/server.py
+Environment=PATH=/opt/iot-g11/bin:/usr/sbin:/usr/bin
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=PYTHONUNBUFFERED=1
+Environment=DATA_DIR=/var/lib/iot-g11
+Environment=IOT_SITE_CONFIG=/etc/iot-g11/site.json
+Environment=IOT_WEB_PORT=18081
+Environment=IOT_SECURE_COOKIE=1
+Environment=IOT_PUBLIC_ORIGIN=https://iot.handsomeinformaticsclub.xyz
+Environment=IOT_TRUST_PROXY=1
+Environment=MQTT_HOST=127.0.0.1
+Environment=MQTT_PORT=18884
+Environment=XDG_CONFIG_HOME=/etc/iot-g11/mqtt-client
+StateDirectory=iot-g11
+StateDirectoryMode=0700
+UMask=0077
+Restart=on-failure
+RestartSec=2s
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target

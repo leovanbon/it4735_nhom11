@@ -1,0 +1,36 @@
+__pycache__/
+*.pyc
+*.log
+
+# Runtime data and databases
+data/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+
+# Local environment files
+.env
+.env.*
+
+# Firmware Wi-Fi/MQTT credentials (keep the example template)
+firmware/sensor_console/wifi_config.h
+firmware/sensor_console/wifi_config.*.h
+!firmware/sensor_console/wifi_config.example.h
+
+# Provisioned secrets and broker credentials
+bootstrap.json
+site.json
+*.passwd
+*.acl
+
+# Keys and certificates
+*.pem
+*.key
+*.crt
+*.p12
+
+# Device-specific OTA configuration and private firmware images
+firmware/sensor_console/ota_config.h
+*.bin
+*.ota
+*.elf

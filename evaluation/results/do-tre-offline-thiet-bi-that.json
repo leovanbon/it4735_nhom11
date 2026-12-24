@@ -1,0 +1,25 @@
+{
+  "data_origin": "live_esp32_vps_firefox",
+  "started_at": "2026-12-16T14:03:18.573Z",
+  "operation": "offline",
+  "output": {
+    "estimated_browser_to_server_offset_s": -0.0028722286224365234,
+    "clock_probe_rtt_s": 0.05800008773803711,
+    "last_sample_to_offline_dom_s": 14.973179817199707,
+    "offline_to_online_dom_s": 20.038999795913696,
+    "transitions": [
+      {
+        "online": false,
+        "displayed_at": 1797429845.551,
+        "last_received": 1797429830.574948,
+        "label": "Thiết bị ngoại tuyến"
+      },
+      {
+        "online": true,
+        "displayed_at": 1797429865.59,
+        "last_received": 1797429865.2072084,
+        "label": "ESP32 đang kết nối"
+      }
+    ]
+  }
+}
